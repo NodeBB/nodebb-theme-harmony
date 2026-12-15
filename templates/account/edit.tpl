@@ -90,9 +90,6 @@
 				{{{ if !username:disableEdit }}}
 				<li class="list-group-item"><a href="{config.relative_path}/user/{userslug}/edit/username" class="text-decoration-none text-reset">{{tx("user:change-username")}}</a></li>
 				{{{ end }}}
-				{{{ if !email:disableEdit }}}
-				<li class="list-group-item"><a href="{config.relative_path}/user/{userslug}/edit/email" class="text-decoration-none text-reset">{{tx("user:change-email")}}</a></li>
-				{{{ end }}}
 				{{{ if canChangePassword }}}
 				<li class="list-group-item"><a href="{config.relative_path}/user/{userslug}/edit/password" class="text-decoration-none text-reset">{{tx("user:change-password")}}</a></li>
 				{{{ end }}}
@@ -100,6 +97,8 @@
 				<li class="list-group-item"><a href="{config.relative_path}{./link}" class="text-decoration-none text-reset">{{tx(./text)}}</a></li>
 				{{{ end }}}
 			</ul>
+
+			<!-- IMPORT partials/account/emails.tpl -->
 
 			{{{ if config.requireEmailConfirmation }}}
 			{{{ if (email && isSelf) }}}
