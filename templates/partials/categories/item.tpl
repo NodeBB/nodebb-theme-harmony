@@ -25,7 +25,7 @@
 					<span class="fw-normal">{humanReadableNumber(./totalPostCount, 0)}</span>
 				</span>
 				{{{ if ./teaser }}}
-				<a href="{config.relative_path}{./teaser.url}" class="border badge bg-transparent text-muted fw-normal timeago {{{ if (!./teaser.timestampISO || config.theme.mobileTopicTeasers) }}}hidden{{{ end }}}" title="{./teaser.timestampISO}"></a>
+				<a href="{./teaser.url}" class="border badge bg-transparent text-muted fw-normal timeago {{{ if (!./teaser.timestampISO || config.theme.mobileTopicTeasers) }}}hidden{{{ end }}}" title="{./teaser.timestampISO}"></a>
 				{{{ end }}}
 			</div>
 			{{{ end }}}
