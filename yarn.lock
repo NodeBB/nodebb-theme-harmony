@@ -73,15 +73,15 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@fontsource/inter@5.2.8":
-  version "5.2.8"
-  resolved "https://registry.npmjs.org/@fontsource/inter/-/inter-5.2.8.tgz"
-  integrity sha512-P6r5WnJoKiNVV+zvW2xM13gNdFhAEpQ9dQJHt3naLvfg+LkF2ldgSLiF4T41lf1SQCM9QmkqPTn4TH568IRagg==
+"@fontsource/inter@5.3.2":
+  version "5.3.2"
+  resolved "https://registry.npmjs.org/@fontsource/inter/-/inter-5.3.2.tgz"
+  integrity sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w==
 
-"@fontsource/poppins@5.2.7":
-  version "5.2.7"
-  resolved "https://registry.npmjs.org/@fontsource/poppins/-/poppins-5.2.7.tgz"
-  integrity sha512-6uQyPmseo4FgI97WIhA4yWRlNaoLk4vSDK/PyRwdqqZb5zAEuc+Kunt8JTMcsHYUEGYBtN15SNkMajMdqUSUmg==
+"@fontsource/poppins@5.3.1":
+  version "5.3.1"
+  resolved "https://registry.npmjs.org/@fontsource/poppins/-/poppins-5.3.1.tgz"
+  integrity sha512-sH7ktN6Hs8VatX6SgvQCVDXk3HonZZNMPhjJT3PaY/4qhzDWKDcqydQG/550sqbjiSLrEqHTsr0EnAT+zcgq/A==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
