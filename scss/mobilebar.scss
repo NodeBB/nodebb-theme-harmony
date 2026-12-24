@@ -59,3 +59,42 @@
 		overflow-y: auto!important;
 	}
 }
+
+[component="bottombar"].fixed-bottom .bottombar-nav,
+[component="bottombar"].sticky-top .bottombar-nav {
+	position: relative;
+}
+
+[component="bottombar"].fixed-bottom .bottombar-nav {
+	@include media-breakpoint-down(lg) {
+		.navigation-dropdown.show,
+		.user-dropdown.show,
+		.search-dropdown.show,
+		.chats-dropdown.show,
+		.notifications-dropdown.show,
+		.drafts-dropdown.show {
+			position: absolute!important;
+			top: auto!important;
+			bottom: 100%!important;
+			margin: 0!important;
+			transform: none!important;
+		}
+	}
+}
+
+[component="bottombar"].sticky-top .bottombar-nav {
+	@include media-breakpoint-down(lg) {
+		.navigation-dropdown.show,
+		.user-dropdown.show,
+		.search-dropdown.show,
+		.chats-dropdown.show,
+		.notifications-dropdown.show,
+		.drafts-dropdown.show {
+			position: absolute!important;
+			top: 100%!important;
+			bottom: auto!important;
+			margin: 0!important;
+			transform: none!important;
+		}
+	}
+}
